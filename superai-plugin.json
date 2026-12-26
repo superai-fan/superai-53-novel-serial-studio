@@ -1,0 +1,30 @@
+{
+  "id": "superai-53",
+  "slug": "novel-serial-studio",
+  "name_en": "SuperAI Serial Novel Studio",
+  "name_zh": "SuperAI 长篇网文工坊",
+  "version": "1.0.0",
+  "category": "writing-office",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "skill_md",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "writing",
+    "novel",
+    "storytelling",
+    "outline",
+    "character",
+    "网文创作",
+    "长篇小说",
+    "写作"
+  ],
+  "summary_en": "Long-form serial fiction workstation with world-bible continuity memory, chapter pacing outlines, and character arc tracking.",
+  "summary_zh": "长篇连载小说创作工作台，内置设定集记忆防吃书、章节细纲推演与人物弧光追踪。",
+  "homepage": "https://superai.fan/plugins/novel-serial-studio",
+  "zero_trust_verified": true
+}
